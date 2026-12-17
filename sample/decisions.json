@@ -1,0 +1,18 @@
+{
+  "reviewed": ["mara ellison", "owen hartley", "devon achebe", "nicholas barrow"],
+  "alias": {"nick barrow": "nicholas barrow"},
+  "display_name": {"nicholas barrow": "Nicholas Barrow"},
+  "different": {"owen hartley": "term"},
+  "hosts": {
+    "Founders Corner": ["Priya Nandakumar"],
+    "Trail and Miles": ["Cole Whitaker"],
+    "Calm Calendar": ["Ingrid Solheim"],
+    "Capital Hallway": ["Ruth Abernathy"],
+    "Quiet Kitchen": ["Lena Marsh"]
+  },
+  "not_person": [],
+  "drop_all": [],
+  "drop_in_show": [["elliot vance", "Trail and Miles"]],
+  "drop_in_episode": [],
+  "weak_rules_off": []
+}
