@@ -1,0 +1,8 @@
+# 중간 결과에는 소개 글 원문이 들어간다
+work/
+# 실제 데이터에 대한 판정
+decisions.json
+!sample/decisions.json
+__pycache__/
+.venv/
+.env
