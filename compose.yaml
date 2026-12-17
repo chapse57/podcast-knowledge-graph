@@ -1,0 +1,15 @@
+# 예시를 돌려 보는 용도의 DB. 이 컴퓨터에서만 접속할 수 있다
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: kg
+      POSTGRES_PASSWORD: sample
+      POSTGRES_DB: kg
+    ports:
+      - "127.0.0.1:5434:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kg -d kg"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
